@@ -1,0 +1,3 @@
+# Bloquer l'accès direct au dossier config
+Order Allow,Deny
+Deny from all

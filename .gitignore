@@ -1,0 +1,37 @@
+# ============================================================
+#  .gitignore — Bambey Sérère TV
+#  Fichiers à NE PAS envoyer sur GitHub
+# ============================================================
+
+# Configuration sensible (base de données)
+config/database.php
+config/infos.php
+
+# Script d'installation (à supprimer après usage)
+setup.php
+
+# Fichier SQL (contient structure + données sensibles)
+database.sql
+
+# Images uploadées par les admins (trop lourdes pour Git)
+assets/images/*.jpg
+assets/images/*.jpeg
+assets/images/*.png
+assets/images/*.gif
+assets/images/*.webp
+uploads/
+
+# Logs d'erreur
+*.log
+error_log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs de code
+.vscode/
+.idea/
+*.swp
+*.swo
