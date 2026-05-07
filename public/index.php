@@ -246,7 +246,7 @@ function extraire_yt(string $url): string {
                     <div class="hero-yt-player">
                         <iframe
                             id="heroPlayer"
-                            src="https://www.youtube.com/embed/GAZQ5WmDMZ4?rel=0&modestbranding=1"
+                            src="https://www.youtube.com/embed/Q_4RxQx77kw?rel=0&modestbranding=1"
                             title="Bambey Sérère TV — Vidéo à la une"
                             frameborder="0"
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
