@@ -65,7 +65,7 @@ bambey-serere-tv/
 │   ├── css/style.css      → Styles globaux
 │   └── images/            → Images (logo, miniatures)
 ├── config/
-│   ├── database.php       → ⚠️ NON sur GitHub (dans .gitignore)
+│   ├── database.php       
 │   └── database.example.php → Modèle de configuration
 ├── includes/
 │   └── auth.php           → Protection pages admin
@@ -76,8 +76,8 @@ bambey-serere-tv/
 │   ├── evenements.php     → Événements
 │   ├── about.php          → À propos
 │   └── contact.php        → Contact
-├── uploads/               → Fichiers uploadés (dans .gitignore)
-├── database.sql           → ⚠️ NON sur GitHub (dans .gitignore)
+├── uploads/               
+├── database.sql           
 └── .htaccess              → Sécurité Apache
 ```
 
@@ -93,11 +93,7 @@ bambey-serere-tv/
 
 ---
 
-## 🔐 Connexion Admin
 
-- URL : `/admin/login.php`
-- Email : `admin@bambeyserere.tv`
-- Mot de passe par défaut : `password` *(à changer !)*
 
 ---
 
